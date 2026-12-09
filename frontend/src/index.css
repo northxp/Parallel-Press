@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+}
+
+body {
+    background-color: #fafafa;
+    /* Posh off-white */
+    color: #18181b;
+    /* Zinc 900 */
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+}
