@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+feedparser
+httpx
+pydantic
+python-dotenv
+google-genai
+groq
+boto3
+mangum
