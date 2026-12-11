@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-    --font-sans: 'Inter', sans-serif;
-    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Times New Roman', Times, serif;
+    --font-serif: 'Times New Roman', Times, serif;
 }
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 body {
-    background-color: #fafafa;
-    /* Posh off-white */
-    color: #18181b;
-    /* Zinc 900 */
-    font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
+    @apply bg-[#fafafa] text-zinc-900 transition-colors duration-300;
+}
+
+.dark body {
+    @apply bg-zinc-950 text-zinc-100;
 }
